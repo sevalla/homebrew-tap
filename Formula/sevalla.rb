@@ -1,28 +1,28 @@
 class Sevalla < Formula
   desc "Official CLI for the Sevalla cloud platform"
   homepage "https://github.com/sevalla/cli"
-  version "2.4.0"
+  version "2.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sevalla/cli/releases/download/v2.4.0/sevalla-darwin-arm64.tar.gz"
-      sha256 "c65f563f0423f62b88bc7655a4fdc6e181a3b73b2db0879a5629800ebd24b376"
+      url "https://github.com/sevalla/cli/releases/download/v2.5.0/sevalla-darwin-arm64.tar.gz"
+      sha256 "966cf554a942a6b165c62769189928e1fae232eeef4c7bddf8a22c7c4bc2689d"
     end
     on_intel do
-      url "https://github.com/sevalla/cli/releases/download/v2.4.0/sevalla-darwin-x64.tar.gz"
-      sha256 "0cd3590490cfdeec5740f9da15fa76d777d01208c560a5ea0c034ea188a15015"
+      url "https://github.com/sevalla/cli/releases/download/v2.5.0/sevalla-darwin-x64.tar.gz"
+      sha256 "39f6031ff8be1a80c2485276d07469630beec40839194a7e444a85da63f077f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sevalla/cli/releases/download/v2.4.0/sevalla-linux-arm64.tar.gz"
-      sha256 "8e05595145a03139d351ece7ebee750ee99648cb2b8a6c0eb3dd8cdcc70cd811"
+      url "https://github.com/sevalla/cli/releases/download/v2.5.0/sevalla-linux-arm64.tar.gz"
+      sha256 "91c6ecf39ff546e33da6d4986496982633fce0bb41e8d9f90442962f56979566"
     end
     on_intel do
-      url "https://github.com/sevalla/cli/releases/download/v2.4.0/sevalla-linux-x64.tar.gz"
-      sha256 "49e80835c2bcf5adf8c9f129e15da506d72cb1102f612f14274e7e5040b86e2b"
+      url "https://github.com/sevalla/cli/releases/download/v2.5.0/sevalla-linux-x64.tar.gz"
+      sha256 "2ee6a2eeabfb92fe380544ab47c1000df1e31e11839aac3c390d3d436b2df95e"
     end
   end
 
